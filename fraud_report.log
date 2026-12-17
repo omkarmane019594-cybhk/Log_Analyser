@@ -1,0 +1,29 @@
+[log_file.txt] [WARNING] 2026-12-16 09:02:45 WARNING User: Rahul | Login Failed | IP: 192.168.1.15 | Password Strength: Weak
+[log_file.txt] [ERROR] 2026-12-16 09:08:33 ERROR User: Amit | Login Failed | IP: 192.168.1.25 | Password Strength: Very Weak
+[log_file.txt] [FAILED_LOGIN, WARNING] 2026-12-16 09:10:15 WARNING User: Sneha | Multiple Failed Login Attempts | IP: 192.168.1.30 | Password Strength: Weak
+[log_file.txt] [ERROR, UNAUTHORIZED] 2026-12-16 09:18:22 ERROR User: Unknown | Unauthorized Access Attempt | IP: 45.120.22.11 | Password Strength: Unknown
+[log_file.txt] [WARNING] 2026-12-16 09:25:55 WARNING User: Amit | Login Failed | IP: 192.168.1.25 | Password Strength: Weak
+[log_file.txt] [WARNING] 2026-12-16 09:45:30 WARNING User: Rahul | Password Expired | IP: 192.168.1.15
+[log_file.txt] [ERROR] 2026-12-16 09:50:05 ERROR User: Amit | Account Locked | IP: 192.168.1.25 | Password Strength: Weak
+
+========== SECURITY SUMMARY ==========
+Failed Login Attempts: 1
+Warnings: 4
+Transactions Found: 0
+Suspicious Transactions: 0
+Suspicious Log Entries: 7
+
+Failed Logins by User:
+Sneha: 1
+
+IP Activity:
+192.168.1.10: 3 log entries
+192.168.1.15: 3 log entries
+192.168.1.20: 2 log entries
+192.168.1.25: 3 log entries
+192.168.1.30: 2 log entries
+45.120.22.11: 1 log entries
+103.45.67.89: 1 log entries
+
+Possible Brute-Force Attacks:
+No brute-force attack detected.
